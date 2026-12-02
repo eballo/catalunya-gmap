@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [6.21.0] - 2026-12-02
+
+### Changed
+- Bump http-proxy-middleware from 4.2.0 to 4.2.2 (#82)
+
 ## [6.20.0] - 2026-11-02
 
 ### Changed
