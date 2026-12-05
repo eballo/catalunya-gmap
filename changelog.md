@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [6.24.0] - 2026-12-05
+
+### Changed
+- Update Jest to 30.5 and clear npm audit alerts (#85)
+
 ## [6.23.0] - 2026-12-05
 
 ### Changed
