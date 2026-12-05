@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [6.22.0] - 2026-12-05
+
+### Changed
+- Bump terser from 5.47.1 to 5.51.4 (#84)
+
 ## [6.21.0] - 2026-12-02
 
 ### Changed
