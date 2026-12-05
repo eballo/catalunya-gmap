@@ -8,15 +8,15 @@
     "@babel/preset-env": "^7.29.7",
     "@googlemaps/js-api-loader": "^2.1.1",
     "@googlemaps/markerclusterer": "^2.5.3",
-    "@jest/globals": "^30.4.1",
-    "babel-jest": "^30.4.1",
+    "@jest/globals": "^30.5.2",
+    "babel-jest": "^30.5.2",
     "dotenv": "^17.4.2",
     "dotenv-webpack": "^9.0.0",
-    "jest": "^30.4.2",
-    "jest-environment-jsdom": "^30.4.1",
+    "jest": "^30.5.2",
+    "jest-environment-jsdom": "^30.5.2",
+    "ssh2-sftp-client": "^12.1.1",
     "webpack": "^5.105.0",
     "webpack-cli": "^7.2.2",
-    "ssh2-sftp-client": "^12.1.1",
     "webpack-dev-server": "^6.0.0"
   },
   "scripts": {
@@ -35,7 +35,9 @@
     "uuid": "^11.1.1",
     "js-yaml@3": {
       "argparse": "^2.0.1"
-    }
+    },
+    "minimatch": "^11.0.10",
+    "glob": "^14.0.6"
   },
   "author": "eballo",
   "license": "ISC"
