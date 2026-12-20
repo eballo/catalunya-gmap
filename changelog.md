@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [6.25.1] - 2026-12-20
+
+### Changed
+- fix: delete marker images that are never drawn (#87)
+
 ## [6.25.0] - 2026-12-20
 
 ### Changed
