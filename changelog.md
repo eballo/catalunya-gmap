@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [6.25.0] - 2026-12-20
+
+### Changed
+- chore: stop loading unused jQuery and Bootstrap in the demo page (#86)
+
 ## [6.24.0] - 2026-12-05
 
 ### Changed
