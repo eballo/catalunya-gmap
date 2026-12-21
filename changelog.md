@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [6.26.0] - 2026-12-21
+
+### Changed
+- Add test-all script for the pre-push hook (#88)
+
 ## [6.25.1] - 2026-12-20
 
 ### Changed
