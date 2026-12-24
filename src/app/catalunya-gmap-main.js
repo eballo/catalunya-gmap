@@ -41,7 +41,10 @@ async function initMapApplication() {
     }
 }
 document.addEventListener('DOMContentLoaded', async () => {
-    await initMapApplication()
+    // A page may load the bundle for its mapping library alone, with no map of ours to draw.
+    if (document.getElementById('gMap')) {
+        await initMapApplication()
+    }
 
     // --- Search List -----
     // #search-list as in catalunya-omap; #search-llista is what the theme's
