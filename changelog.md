@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [6.29.0] - 2026-12-31
+
+### Changed
+- Bump js-yaml from 3.15.2 to 3.15.3 (#92)
+
 ## [6.28.0] - 2026-12-31
 
 ### Changed
