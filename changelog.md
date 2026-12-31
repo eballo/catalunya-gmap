@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [6.29.1] - 2026-12-31
+
+### Changed
+- Bump glob override to 15 to fix security alerts (#93)
+
 ## [6.29.0] - 2026-12-31
 
 ### Changed
