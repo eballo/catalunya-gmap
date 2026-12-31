@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [6.28.0] - 2026-12-31
+
+### Changed
+- Bump ws from 8.23.1 to 8.23.4 (#91)
+
 ## [6.27.0] - 2026-12-31
 
 ### Changed
